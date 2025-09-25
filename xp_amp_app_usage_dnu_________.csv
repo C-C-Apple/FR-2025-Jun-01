@@ -1,0 +1,2 @@
+filename,total_lines,empty_lines,empty_ratio,brace_balance,bracket_balance,missing_keys
+xp_amp_app_usage_dnu-2025-06-01-123257.ips,2,0,0.0,0,0,"session_start,pid"

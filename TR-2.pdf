@@ -1,0 +1,26 @@
+専門家向け説明 (TR-2)
+
+解析対象
+- 6/1本線ログ（JetsamEvent-2025-06-01-130516.ips, xp_amp_app_usage_dnu-2025-06-01-123257.ips）
+- 7月〜8月の会話ZIP（part1=8/3, part2=7/23, part3=7/5）
+
+Template-1 結果
+- 検出：RTCR→triald→RTCR パターン
+- xp_amp：極端な短縮と必須欠落
+- Jetsam：リソース異常
+- TamperSuspect指紋：検出なし（status=NO_TAMPER）
+→ 解釈：自然クラッシュ単独では説明困難だが、本文改ざんの痕跡はなし。
+
+Template-2 結果
+- zip1（2025-08-03, sub）: status=FOUND, score=12
+- zip2（2025-07-23, sub）: status=FOUND, score=12
+- zip3（2025-07-05, sub）: status=FOUND, score=17
+- 理由：Unicode密度異常 (410–534/10k), timestamp非単調, triald/ABTest近傍, PID欠落, whitespace run≥310
+- 代表日≠6/1 → role=sub
+→ 解釈：ターゲット日以外のサブログに強い Tamper痕跡（会話合冊不整合）。
+
+総合評価
+- 6/1：Tamper痕跡なし、ただし挙動異常（triald割込・xp_amp欠落・Jetsam異常）
+- 7月以降：強いTamper痕跡（会話改ざん、日付不整合、role=sub）
+- Template-1=「本文改ざんなし」／Template-2=「会話合冊不整合」。両者を組み合わせることで、
+  「6/1はTamperなし証拠ライン」「7月以降はTamper強化ライン」という二層構造を形成。

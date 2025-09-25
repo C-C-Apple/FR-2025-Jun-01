@@ -1,0 +1,16 @@
+{
+  "target_dates": ["2025-06-01"],
+  "unicode_threshold_per_10k": 50,
+  "whitespace_run_threshold": 300,
+  "score_weights": {
+    "jp_tamper": 3,
+    "unicode_density": 4,
+    "whitespace_run": 3,
+    "time_nonmonotonic_t2": 3,
+    "triald_abtest_near": 5,
+    "pid_session_missing": 5,
+    "clipboard_or_wrap": 3
+  },
+  "languages_for_summaries": ["ja","zh","vi","en"],
+  "t2_enable_70step_on_review": true
+}

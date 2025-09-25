@@ -1,0 +1,32 @@
+[
+  {
+    "original_path_in_zip": "part1.txt",
+    "representative_date": "2025-08-03",
+    "role": "sub",
+    "sha256": "09cbafbd251a47cadab496303be1ed23496ac30de79e222d5b6101f5b025493d",
+    "status": "FOUND",
+    "score": 12,
+    "short_reason": "unicode_density=534/10k; timestamp_nonmonotonic; triald/ABTest_near",
+    "output_paths": []
+  },
+  {
+    "original_path_in_zip": "part2.txt",
+    "representative_date": "2025-07-23",
+    "role": "sub",
+    "sha256": "7ead6e408c7c3f9569221bee53d9a5902dd9977155b62c76c194b638c1d342ea",
+    "status": "FOUND",
+    "score": 12,
+    "short_reason": "unicode_density=452/10k; timestamp_nonmonotonic; triald/ABTest_near",
+    "output_paths": []
+  },
+  {
+    "original_path_in_zip": "part3.txt",
+    "representative_date": "2025-07-05",
+    "role": "sub",
+    "sha256": "8bdef3268b594cc5c8a6ee80bd0ed36a0ef4d2c7b520b56d57d64242b6b21e44",
+    "status": "FOUND",
+    "score": 17,
+    "short_reason": "unicode_density=410/10k; timestamp_nonmonotonic; triald/ABTest_near; pid/session_missing",
+    "output_paths": []
+  }
+]

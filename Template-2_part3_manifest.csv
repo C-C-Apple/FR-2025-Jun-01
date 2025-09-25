@@ -1,0 +1,2 @@
+file,sha256,status,score,reasons,representative_date,role
+part3.txt,8bdef3268b594cc5c8a6ee80bd0ed36a0ef4d2c7b520b56d57d64242b6b21e44,FOUND,17,"['unicode_density=410/10k', 'timestamp_nonmonotonic', 'triald/ABTest_near', 'pid/session_missing']",2025-07-05,sub

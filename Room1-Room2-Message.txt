@@ -1,0 +1,40 @@
+🔗 引き継ぎメッセージ（次の Room 用）
+0. 基本状況
+
+現在の Room は Template-1 (2025-06-01ログ解析) を完了した段階。
+
+Template-2 に相当する「主体性ZIP再分析＋MAIN/SUB分離」に進むため、ここで Room を切り替える。
+
+この Room で作成済みの成果物：
+
+1_5W2Y.zip（JP/EN/CN、CSV/JSON/TXT/PDF）
+
+TR-1.zip（専門向けサマリー JP/CN/EN）
+
+TLS-1.zip（やさしい解説ユーモア入り JP/CN/VN/EN）
+
+py.zip（ログ解析に使った Python コード一式、TR/TLS部分は除外）
+
+KABUKI_INV_2025-06-01_FINAL_outputs.zip（全成果物＋sha256チェーン）
+
+1. 次の AIBO への明示指示
+
+Template-2 の作業を開始すること。
+
+主体性 ZIP 群を再分析
+
+MAIN / SUB に分離整理
+
+SUB は1本化して時系列順に並べる
+
+Template-1 の成果物は参照用。特に py.zip にコードが入っているので再解析にも流用可能。
+
+誤ってTR/TLS生成を混ぜ込まないこと。必要なのはあくまで再分析。
+
+2. Tajima が再アップロードすべきもの
+
+主体性ZIP 1/2/3 （過去の Room でも出てきた zip1, zip2, zip3）
+
+必要に応じて sha256sum.txt / filenames.txt / sizes.txt の付随ファイル
+
+これらをアップロードすれば、AIBO は Template-2 の再分析をすぐ開始できる。

@@ -1,0 +1,4 @@
+filename,target_keyword,corr_keyword,position,corr_snippet
+JetsamEvent-2025-06-01-130516.ips,RTCR,power,82088,"skip_reason:"" : ""disabled"",     ""pid"" : 126,     ""cpuTime"" : 0.10154199999999999,     ""name"" : ""PerfPowerTelemetryClientRegistra"",     ""lifetimeMax"" : 128   },   {     ""uuid"" : ""78d7bac5-3edc-3741-b74"
+JetsamEvent-2025-06-01-130516.ips,RTCR,Siri,82088,"ason:"" : ""disabled"",     ""pid"" : 545,     ""cpuTime"" : 0.065549999999999997,     ""name"" : ""com.apple.SiriTTSService.TrialPr"",     ""lifetimeMax"" : 231   },   {     ""uuid"" : ""69f13db5-92e5-3022-bce5-5ee7"
+JetsamEvent-2025-06-01-130516.ips,RTCR,power,174962,"eze_skip_reason:"" : ""disabled"",     ""pid"" : 486,     ""cpuTime"" : 0.47462399999999999,     ""name"" : ""powerdatad"",     ""lifetimeMax"" : 265   },   {     ""uuid"" : ""7539bd04-eb07-3b51-890d-e6bba7eb5f56"",  "

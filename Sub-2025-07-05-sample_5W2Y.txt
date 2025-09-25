@@ -1,0 +1,7 @@
+WHEN:2025-07-05
+WHERE:Sub-2025-07-05-sample.log
+WHO:unknown
+WHAT:FOUND
+HOW:JP_TAMPER_hits=5; unicode_density=410/10k
+WHY:conversation tamper suspected
+YES_NO:YES

@@ -1,1 +1,1 @@
-# FR-2025-Jun-01
+Analyzer T2 v2.3.2 for Template-2 tamper analysis. Usage: python main.py --path <zip> --out <out_dir> --config config.json

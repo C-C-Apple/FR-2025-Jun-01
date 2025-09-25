@@ -1,0 +1,5 @@
+Sub-2025-07-05-sample.log
+status=FOUND
+role=sub
+rep_date=2025-07-05
+reasons=JP_TAMPER_hits=5; unicode_density=410/10k
